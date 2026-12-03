@@ -51,6 +51,8 @@
 </head>
 
 <body class="loading-state">
+  <a class="skip-link" href="#top">Skip to content</a>
+
   <!-- Top Optical Laser Progress Rail -->
   <div class="top-laser-progress" id="topLaserProgress" aria-hidden="true">
     <div class="laser-beam-fill" id="laserBeamFill"></div>
@@ -72,23 +74,21 @@
 
   <!-- Top Sticky Navigation Bar -->
   <header class="site-header">
-    <div class="header-left">
-      <a class="wordmark" href="#top" aria-label="FRAME home">
-        FR<span class="aperture-glyph">A</span>ME
-      </a>
-      <div class="live-timecode-pill" title="Live 24 FPS SMPTE Timecode">
-        <span class="rec-dot"></span>
-        <span class="tc-label">REC</span>
-        <span class="tc-display" id="timecodeDisplay">00:00:00:00</span>
-        <span class="tc-fps">24 FPS</span>
-      </div>
-    </div>
+    <a class="wordmark" href="#top" aria-label="FRAME home">
+      FR<span class="aperture-glyph">A</span>ME
+    </a>
+
+    <nav class="header-nav" aria-label="Quick links">
+      <a href="#work">Photography</a>
+      <a href="#reels">Motion</a>
+      <a href="#about">About</a>
+    </nav>
 
     <div class="header-controls">
       <!-- Book CTA Button -->
       <a href="#contact" class="header-cta-btn">
-        <span>SAY HELLO</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <span>Let’s talk</span>
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <path d="M7 17L17 7M17 7H7M17 7V17" />
         </svg>
       </a>
@@ -96,7 +96,7 @@
       <!-- Menu Trigger -->
       <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="site-menu">
         <span class="menu-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="menu-label">INDEX</span>
+        <span class="menu-label">MENU</span>
       </button>
     </div>
   </header>
@@ -105,48 +105,20 @@
   <nav class="menu-overlay" id="site-menu" aria-label="Primary navigation" aria-hidden="true" inert>
     <div class="menu-bg-glow" aria-hidden="true"></div>
     <div class="menu-top-bar">
-      <span class="mono">INDEX // ARCHIVE DIRECTORY</span>
+      <span class="mono">EXPLORE FRAME</span>
       <button class="menu-close" type="button" aria-label="Close navigation menu">✕</button>
     </div>
 
     <div class="menu-inner">
       <div class="menu-links">
-        <a href="#about" data-num="01">
-          <span class="link-meta">PHILOSOPHY &amp; PROFILE</span>
-          <span class="link-text">ABOUT ME</span>
-        </a>
-        <a href="#showreel" data-num="02">
-          <span class="link-meta">2026 SHOWREEL · <span class="nav-pending-tag">PENDING</span></span>
-          <span class="link-text">FRAMES IN MOTION</span>
-        </a>
-        <a href="#disciplines" data-num="03">
-          <span class="link-meta">DISCIPLINES &amp; CRAFT</span>
-          <span class="link-text">WHAT I DO</span>
-        </a>
-        <a href="#work" data-num="04">
-          <span class="link-meta">PHOTOGRAPHY ARCHIVE</span>
-          <span class="link-text">SELECTED WORKS</span>
-        </a>
-        <a href="#reels" data-num="05">
-          <span class="link-meta">MOTION ARCHIVE &amp; AFTERMOVIES</span>
-          <span class="link-text">REELS &amp; AFTERMOVIES</span>
-        </a>
-        <a href="#instagram" data-num="06">
-          <span class="link-meta">DAILY VISUAL FEED</span>
-          <span class="link-text">INSTAGRAM</span>
-        </a>
-        <a href="#experience" data-num="07">
-          <span class="link-meta">COLLEGE PRODUCTION &amp; MEDIA</span>
-          <span class="link-text">CAMPUS EXPERIENCE</span>
-        </a>
-        <a href="#skills" data-num="08">
-          <span class="link-meta">APPROACH &amp; PACING</span>
-          <span class="link-text">HOW I CREATE</span>
-        </a>
-        <a href="#contact" data-num="09">
-          <span class="link-meta">CONVERSATIONS &amp; PROJECTS</span>
-          <span class="link-text">GET IN TOUCH</span>
-        </a>
+        <a href="#work" data-num="01"><span class="link-text">PHOTOGRAPHY</span></a>
+        <a href="#reels" data-num="02"><span class="link-text">REELS &amp; AFTERMOVIES</span></a>
+        <a href="#about" data-num="03"><span class="link-text">ABOUT ME</span></a>
+        <a href="#disciplines" data-num="04"><span class="link-text">WHAT I DO</span></a>
+        <a href="#experience" data-num="05"><span class="link-text">CAMPUS EXPERIENCE</span></a>
+        <a href="#skills" data-num="06"><span class="link-text">HOW I CREATE</span></a>
+        <a href="#instagram" data-num="07"><span class="link-text">INSTAGRAM</span></a>
+        <a href="#contact" data-num="08"><span class="link-text">GET IN TOUCH</span></a>
       </div>
 
       <div class="menu-footer-grid">
@@ -168,234 +140,33 @@
     </div>
   </nav>
 
-  <main id="top">
-    <!-- HERO SECTION (FLYING PORTRAIT CUTOUT HERO) -->
-    <section class="hero hero-cutout-stage" id="hero" aria-labelledby="hero-title">
-      <!-- Layer 1: Dark Backdrop & Subtle Vignette (no photo background, no video) -->
-      <div class="hero-dark-backdrop" aria-hidden="true">
-        <div class="hero-ambient-glow"></div>
-        <div class="hero-vignette-overlay"></div>
-      </div>
-
-      <!-- Layer 4 (Part A): Corner HUD Texts -->
-      <div class="hero-corner-hud" aria-hidden="true">
-        <div class="corner-hud-item top-left">
-          <span class="mono">Photographer · Videographer · Editor</span>
-        </div>
-        <div class="corner-hud-item top-right">
-          <a href="#about" class="mono scroll-cue">SCROLL ↓</a>
-        </div>
-        <div class="corner-hud-item bottom-left">
-          <span class="mono">Tanmay Chavan</span>
-        </div>
-        <div class="corner-hud-item bottom-right">
-          <span class="mono">Pune, India</span>
-        </div>
-      </div>
-
-      <!-- Layer 2: Giant Title BEHIND the cutout portrait -->
-      <div class="hero-title-container">
-        <h1 id="hero-title" class="giant-name-title">TANMAY</h1>
-      </div>
-
-      <!-- Layer 3: Cutout Portrait IN FRONT of the letters, anchored to bottom -->
-      <div class="hero-cutout-wrapper" id="heroCutoutWrapper">
-        <picture class="hero-cutout-picture">
-          <source type="image/webp" srcset="assets/cutout/portrait_cutout_600.webp 600w, assets/cutout/portrait_cutout_1000.webp 1000w, assets/cutout/portrait_cutout_1600.webp 1600w" sizes="(max-width: 600px) 90vw, (max-width: 1024px) 70vw, 55vw">
-          <img src="assets/cutout/portrait_cutout_1000.png"
-               alt="Tanmay Chavan"
-               id="travelingPortrait"
-               class="hero-portrait-cutout"
-               width="1024"
-               height="1023">
-        </picture>
-      </div>
-
-      <!-- Layer 4 (Part B): Subtitle & Action Buttons -->
-      <div class="hero-bottom-controls">
-        <p class="hero-tagline-subtitle">I STOP WHEN A FRAME FEELS RIGHT.</p>
-        <div class="hero-actions-row">
-          <a href="#motion-video" class="btn-primary hero-btn">
-            <span class="btn-play-badge" aria-hidden="true">
-              <svg width="8" height="9" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 1px;"><polygon points="5 3 20 12 5 21"/></svg>
-            </span>
-            <span>WATCH VIDEO</span>
-          </a>
-          <a href="#work" class="btn-secondary hero-btn">
-            <span>SEE MY PHOTOS</span>
-            <span class="btn-arrow" aria-hidden="true">↓</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT / PHILOSOPHY SECTION -->
-    <section class="about section-pad" id="about" aria-labelledby="about-heading">
-      <div class="about-grid">
-        <div class="about-lead">
-          <p class="eyebrow">PHILOSOPHY &amp; PROFILE // 01</p>
-          <h2 id="about-heading">THE HUMAN<br><span class="text-stroke">BETWEEN TAKES.</span></h2>
-
-          <div class="about-body">
-            <p class="lead-paragraph">
-              I’m <strong>Tanmay Chavan</strong>, a photographer, videographer and video editor based in Pune, Maharashtra with roots in Nagpur. I serve as the <strong>Multimedia Head at SESA</strong> (Software Engineering Student Association) and a <strong>Volunteer at V-Click Production</strong> (our college multimedia club).
-            </p>
-            <p>
-              I shoot on my Samsung Galaxy S23 and edit across Adobe Premiere Pro and Lightroom. Whether it's high-octane car meets, bike culture, campus aftermovies, live concerts, or quiet street geometry, I focus on authentic visual rhythm and cinematic atmosphere.
-            </p>
-            <p class="about-setup-line mono">Shot on Galaxy S23. Cut in Premiere Pro. Graded in Lightroom.</p>
+  <main id="top" tabindex="-1">
+    <section class="home-hero" id="hero" aria-labelledby="hero-title">
+      <div class="home-hero-inner">
+        <div class="home-hero-stage">
+          <div class="home-hero-details mono">
+            <p>Tanmay Chavan <span>Photography &amp; motion</span></p>
+            <p>Pune, India</p>
           </div>
+          <h1 id="hero-title" class="home-hero-type" aria-label="Tanmay Chavan">Tanmay</h1>
+          <img class="home-hero-portrait"
+            src="assets/cutout/portrait_cutout_1000.webp"
+            srcset="assets/cutout/portrait_cutout_600.webp 600w, assets/cutout/portrait_cutout_1000.webp 1000w, assets/cutout/portrait_cutout_1600.webp 1600w"
+            sizes="(max-width: 760px) 570px, (max-width: 1200px) 660px, 810px"
+            width="1000" height="999" fetchpriority="high"
+            alt="Tanmay Chavan in sunglasses with his arms folded">
+          <span class="home-hero-type home-hero-type-outline" aria-hidden="true">Tanmay</span>
+        </div>
 
-          <!-- Role Chips in one row (compact) -->
-          <div class="about-roles-shelf">
-            <span class="shelf-label mono">ROLES &amp; MULTIMEDIA CREW</span>
-            <div class="role-chips-row" role="list" aria-label="Multimedia roles">
-              <span class="role-chip" role="listitem">MULTIMEDIA HEAD // SESA</span>
-              <span class="role-chip" role="listitem">VOLUNTEER // V-CLICK PRODUCTION</span>
-              <span class="role-chip" role="listitem">AFTERMOVIE LEAD // VISHWACONCLAVE</span>
-            </div>
-          </div>
-
-          <!-- Action Buttons -->
-          <div class="about-actions-row">
-            <a href="#motion-video" class="btn-primary about-btn">
-              <span class="btn-play-badge" aria-hidden="true">
-                <svg width="8" height="9" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 1px;"><polygon points="5 3 20 12 5 21"/></svg>
-              </span>
-              <span>WATCH VIDEO</span>
+        <div class="home-hero-footer">
+          <p class="home-hero-tagline">I stop when a frame feels right.</p>
+          <div class="home-hero-actions">
+            <a href="#work" class="home-hero-action home-hero-action-primary">
+              Explore photos <span aria-hidden="true">↓</span>
             </a>
-            <a href="#contact" class="btn-secondary about-btn">
-              <span>SAY HELLO</span>
-              <span class="btn-arrow" aria-hidden="true">↗</span>
+            <a href="#motion-video" class="home-hero-action">
+              Watch video <span aria-hidden="true">▸</span>
             </a>
-          </div>
-        </div>
-
-        <!-- Portrait Card (Properly Placed Inside Grid) -->
-        <div class="about-portrait-card">
-          <div class="portrait-frame">
-            <div class="portrait-sprocket top" aria-hidden="true"></div>
-            <picture>
-              <source type="image/webp" srcset="assets/optimized/profile_tanmay_portrait-640.webp 1x, assets/optimized/profile_tanmay_portrait-1280.webp 2x">
-              <img src="ProfilePhoto.jpeg"
-                alt="Tanmay Chavan — Portrait"
-                width="460"
-                height="575"
-                loading="lazy"
-                decoding="async"
-                class="portrait-img">
-            </picture>
-            <div class="portrait-sprocket bottom" aria-hidden="true"></div>
-          </div>
-          <div class="camera-tag mono">TANMAY CHAVAN // PHOTOGRAPHY &amp; EDITING</div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SHOWREEL SECTION // 02 (OFFICIAL MASTER SHOWREEL: PENDING) -->
-    <section class="showreel-section section-pad" id="showreel" aria-labelledby="showreel-heading">
-      <div class="showreel-section-container">
-        <div class="section-header-split">
-          <div>
-            <div class="showreel-eyebrow-row">
-              <p class="eyebrow">SHOWREEL // 02</p>
-              <span class="showreel-pending-pill mono">
-                <span class="pending-dot"></span>
-                <span>STATUS: PENDING</span>
-              </span>
-            </div>
-            <h2 id="showreel-heading">FRAMES IN<br><span class="text-stroke">MOTION.</span></h2>
-          </div>
-          <div class="showreel-intro-block">
-            <p class="section-intro-text">
-              Official 2026 Master Showreel is currently being cut in DaVinci Resolve &amp; Premiere Pro. A curated director's cut compiling commercial cinematography, automotive motion, and college aftermovies is dropping soon.
-            </p>
-          </div>
-        </div>
-
-        <!-- Sleek Studio Teaser / Pending Card -->
-        <div class="showreel-pending-stage">
-          <div class="pending-stage-backdrop">
-            <div class="pending-grid-overlay" aria-hidden="true"></div>
-            <span class="pending-reticle reticle-tl" aria-hidden="true"></span>
-            <span class="pending-reticle reticle-tr" aria-hidden="true"></span>
-            <span class="pending-reticle reticle-bl" aria-hidden="true"></span>
-            <span class="pending-reticle reticle-br" aria-hidden="true"></span>
-
-            <div class="pending-stage-content">
-              <div class="pending-header-meta">
-                <span class="pending-chip mono">TC // 00:00:00:00</span>
-                <span class="pending-chip mono highlight">
-                  <span class="pending-dot"></span>
-                  <span>OFFICIAL SHOWREEL: PENDING</span>
-                </span>
-                <span class="pending-chip mono">SUITE: RESOLVE &amp; PREMIERE</span>
-              </div>
-
-              <div class="pending-centerpiece">
-                <div class="pending-film-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="2" y="2" width="20" height="20" rx="3"></rect>
-                    <path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"></path>
-                  </svg>
-                </div>
-                <h3 class="pending-main-title">2026 MASTER SHOWREEL IN PRODUCTION</h3>
-                <p class="pending-sub-desc">
-                  Tanmay is currently compiling his best cinematography, automotive tracking, and festival aftermovies into one official showcase.
-                </p>
-              </div>
-
-              <div class="pending-footer-action">
-                <a href="#motion-video" class="btn-primary pending-cta-btn">
-                  <span class="btn-play-badge" aria-hidden="true">
-                    <svg width="8" height="9" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 1px;"><polygon points="5 3 20 12 5 21"/></svg>
-                  </span>
-                  <span>WATCH VIDEO FOOTAGE &amp; REELS ↓</span>
-                </a>
-                <span class="pending-footnote mono">CINEMATIC VIDEO CUT, COLLEGE AFTERMOVIES &amp; PODCAST AVAILABLE IN SECTION 05</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHAT I DO SECTION -->
-    <section class="what-i-do-section section-pad" id="disciplines" aria-labelledby="disciplines-heading">
-      <div class="what-i-do-container">
-        <div class="section-header-split">
-          <div>
-            <p class="eyebrow">DISCIPLINES // 03</p>
-            <h2 id="disciplines-heading">WHAT<br><span class="text-stroke">I DO.</span></h2>
-          </div>
-          <div class="what-i-do-copy">
-            <p class="section-intro-text">
-              <strong>I shoot on a Samsung Galaxy S23.</strong> Photography, event coverage, reels, video editing — that's what I do. I'm drawn to candid moments, speed, light, and the quiet details most people walk past. I work in Pune and travel when I can, focusing on authentic visual rhythm and cinematic atmosphere.
-            </p>
-          </div>
-        </div>
-
-        <div class="services-grid">
-          <div class="service-card" tabindex="0">
-            <span class="mono service-num">01</span>
-            <h3>Photography</h3>
-            <p>Street, candid portraits, automotive culture, architecture, and finding unusual frames in everyday moments.</p>
-          </div>
-          <div class="service-card" tabindex="0">
-            <span class="mono service-num">02</span>
-            <h3>Event Coverage</h3>
-            <p>Capturing the live energy of college fests, concerts, and campus gatherings with dynamic ground coverage.</p>
-          </div>
-          <div class="service-card" tabindex="0">
-            <span class="mono service-num">03</span>
-            <h3>Reels</h3>
-            <p>Short-form vertical video crafted for punchy rhythm, organic sound design, and engaging social feeds.</p>
-          </div>
-          <div class="service-card" tabindex="0">
-            <span class="mono service-num">04</span>
-            <h3>Video Editing</h3>
-            <p>Post-production in Premiere Pro and CapCut with a focus on visual flow, intentional pacing, and mood.</p>
           </div>
         </div>
       </div>
@@ -404,14 +175,8 @@
     <!-- SELECTED WORK SECTION -->
     <section class="work section-pad" id="work" aria-labelledby="work-heading">
       <div class="section-header-split">
-        <div>
-          <p class="eyebrow">A GROWING ARCHIVE // 04</p>
-          <h2 id="work-heading">FRAMES FROM<br><span class="text-stroke">THE CUT.</span></h2>
-        </div>
-        <p class="section-intro-text">
-          Things that make me stop: people, streets, bikes, cars, skies, architecture, travel, shadows, textures, and
-          the unplanned moments in between. Captured on Samsung Galaxy S23 and graded for cinematic presence.
-        </p>
+        <h2 id="work-heading">Selected photography</h2>
+        <p class="section-intro-text">Street scenes, machines, and the unplanned moments in between.</p>
       </div>
 
       <!-- MASONRY SCROLL GALLERY (Built dynamically from /data/photos.json) -->
@@ -1299,22 +1064,14 @@
 
     </section>
 
-        <!-- REELS & VIDEO SHOWCASE SECTION (MATCHING GALLERY FORMAT) -->
-        <!-- REELS & MOTION ARCHIVE -->
-        <!-- REELS & MOTION ARCHIVE -->
+    <!-- REELS & MOTION ARCHIVE -->
     <section class="reels-section section-pad" id="reels" aria-labelledby="reels-heading">
       <div class="reels-section-container">
         <div class="section-header-split">
-          <div>
-            <p class="eyebrow">MOTION ARCHIVE // 05</p>
-            <h2 id="reels-heading">REELS &amp;<br><span class="text-stroke">AFTERMOVIES.</span></h2>
-          </div>
-          <p class="section-intro-text">
-            Short-form visual pacing, dynamic camera movement, event narratives, and multi-cam podcast editing. Official video editing and aftermovie productions by Tanmay Chavan.
-          </p>
+          <h2 id="reels-heading">Reels &amp; aftermovies</h2>
+          <p class="section-intro-text">Automotive footage, campus aftermovies, and multi-camera edits.</p>
         </div>
 
-        
         <!-- Featured Motion Video Showcase -->
         <div class="featured-video-block" id="motion-video">
           <div class="featured-video-header">
@@ -1331,6 +1088,7 @@
               Your browser does not support HTML5 video.
             </video>
           </div>
+          <p class="showreel-note" id="showreel">My full showreel is in production.</p>
         </div>
 
         <!-- Section Subheader for Reels Grid -->
@@ -1429,29 +1187,106 @@
       </div>
     </section>
 
-    <!-- INSTAGRAM FOLLOW STRIP -->
-    <section class="instagram-follow-strip section-pad" id="instagram" aria-labelledby="instagram-heading">
-      <div class="follow-strip-container">
-        <div class="follow-strip-content">
-          <div class="follow-strip-tag mono">
-            <span class="rec-dot"></span>
-            <span>INSTAGRAM // REAL-TIME DISPATCH</span>
+    <!-- ABOUT / PHILOSOPHY SECTION -->
+    <section class="about section-pad" id="about" aria-labelledby="about-heading">
+      <div class="about-grid">
+        <div class="about-lead">
+          <p class="eyebrow">PHILOSOPHY &amp; PROFILE</p>
+          <h2 id="about-heading">THE HUMAN<br><span class="text-stroke">BETWEEN TAKES.</span></h2>
+
+          <div class="about-body">
+            <p class="lead-paragraph">
+              I’m <strong>Tanmay Chavan</strong>, a photographer, videographer and video editor based in Pune, Maharashtra with roots in Nagpur. I serve as the <strong>Multimedia Head at SESA</strong> (Software Engineering Student Association) and a <strong>Volunteer at V-Click Production</strong> (our college multimedia club).
+            </p>
+            <p>
+              I shoot on my Samsung Galaxy S23 and edit across Adobe Premiere Pro and Lightroom. Whether it's high-octane car meets, bike culture, campus aftermovies, live concerts, or quiet street geometry, I focus on authentic visual rhythm and cinematic atmosphere.
+            </p>
+            <p class="about-setup-line mono">Shot on Galaxy S23. Cut in Premiere Pro. Graded in Lightroom.</p>
           </div>
-          <h2 id="instagram-heading" class="follow-strip-heading">
-            FROM THE FEED.<br>
-            <span class="text-stroke">@IO.TANMAY</span>
-          </h2>
-          <p class="follow-strip-desc">
-            Daily visual experiments, behind-the-scenes moments, reels, and camera tests direct from Pune.
-          </p>
+
+          <!-- Role Chips in one row (compact) -->
+          <div class="about-roles-shelf">
+            <span class="shelf-label mono">ROLES &amp; MULTIMEDIA CREW</span>
+            <div class="role-chips-row" role="list" aria-label="Multimedia roles">
+              <span class="role-chip" role="listitem">MULTIMEDIA HEAD // SESA</span>
+              <span class="role-chip" role="listitem">VOLUNTEER // V-CLICK PRODUCTION</span>
+              <span class="role-chip" role="listitem">AFTERMOVIE LEAD // VISHWACONCLAVE</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="about-actions-row">
+            <a href="#motion-video" class="btn-primary about-btn">
+              <span class="btn-play-badge" aria-hidden="true">
+                <svg width="8" height="9" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 1px;"><polygon points="5 3 20 12 5 21"/></svg>
+              </span>
+              <span>WATCH VIDEO</span>
+            </a>
+            <a href="#contact" class="btn-secondary about-btn">
+              <span>SAY HELLO</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
-        <div class="follow-strip-actions">
-          <a href="https://instagram.com/io.tanmay" target="_blank" rel="noopener noreferrer" class="btn-primary follow-strip-btn">
-            <span>FOLLOW @IO.TANMAY</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <path d="M7 17L17 7M17 7H7M17 7V17" />
-            </svg>
-          </a>
+
+        <!-- Portrait Card (Properly Placed Inside Grid) -->
+        <div class="about-portrait-card">
+          <div class="portrait-frame">
+            <div class="portrait-sprocket top" aria-hidden="true"></div>
+            <picture>
+              <source type="image/webp" srcset="assets/optimized/profile_tanmay_portrait-640.webp 1x, assets/optimized/profile_tanmay_portrait-1280.webp 2x">
+              <img src="ProfilePhoto.jpeg"
+                alt="Tanmay Chavan — Portrait"
+                width="460"
+                height="575"
+                loading="lazy"
+                decoding="async"
+                class="portrait-img">
+            </picture>
+            <div class="portrait-sprocket bottom" aria-hidden="true"></div>
+          </div>
+          <div class="camera-tag mono">TANMAY CHAVAN // PHOTOGRAPHY &amp; EDITING</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHAT I DO SECTION -->
+    <section class="what-i-do-section section-pad" id="disciplines" aria-labelledby="disciplines-heading">
+      <div class="what-i-do-container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">DISCIPLINES</p>
+            <h2 id="disciplines-heading">WHAT<br><span class="text-stroke">I DO.</span></h2>
+          </div>
+          <div class="what-i-do-copy">
+            <p class="section-intro-text">
+              <strong>I shoot on a Samsung Galaxy S23.</strong> Photography, event coverage, reels, video editing — that's what I do. I'm drawn to candid moments, speed, light, and the quiet details most people walk past. I work in Pune and travel when I can, focusing on authentic visual rhythm and cinematic atmosphere.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card" tabindex="0">
+            <span class="mono service-num">01</span>
+            <h3>Photography</h3>
+            <p>Street, candid portraits, automotive culture, architecture, and finding unusual frames in everyday moments.</p>
+          </div>
+          <div class="service-card" tabindex="0">
+            <span class="mono service-num">02</span>
+            <h3>Event Coverage</h3>
+            <p>Capturing the live energy of college fests, concerts, and campus gatherings with dynamic ground coverage.</p>
+          </div>
+          <div class="service-card" tabindex="0">
+            <span class="mono service-num">03</span>
+            <h3>Reels</h3>
+            <p>Short-form vertical video crafted for punchy rhythm, organic sound design, and engaging social feeds.</p>
+          </div>
+          <div class="service-card" tabindex="0">
+            <span class="mono service-num">04</span>
+            <h3>Video Editing</h3>
+            <p>Post-production in Premiere Pro and CapCut with a focus on visual flow, intentional pacing, and mood.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -1464,7 +1299,7 @@
         <header class="campus-header">
           <div class="campus-header-meta">
             <div class="campus-eyebrow-row">
-              <span class="mono eyebrow">CAMPUS PRODUCTION // 07</span>
+              <span class="mono eyebrow">CAMPUS PRODUCTION</span>
               <div class="campus-status-badge">
                 <span class="status-pulse-dot"></span>
                 <span class="status-text mono">VIT PUNE • MULTIMEDIA</span>
@@ -1670,7 +1505,7 @@
       <div class="skills-container">
         <div class="skills-intro">
           <div class="skills-eyebrow-row">
-            <p class="eyebrow" id="skills-heading">HOW I CREATE // 08</p>
+            <p class="eyebrow" id="skills-heading">HOW I CREATE</p>
             <div class="skills-status-badge">
               <span class="status-pulse-dot"></span>
               <span class="status-text mono">METHODOLOGY &amp; CRAFT</span>
@@ -1761,10 +1596,37 @@
       </div>
     </section>
 
+    <!-- INSTAGRAM FOLLOW STRIP -->
+    <section class="instagram-follow-strip section-pad" id="instagram" aria-labelledby="instagram-heading">
+      <div class="follow-strip-container">
+        <div class="follow-strip-content">
+          <div class="follow-strip-tag mono">
+            <span class="rec-dot"></span>
+            <span>INSTAGRAM</span>
+          </div>
+          <h2 id="instagram-heading" class="follow-strip-heading">
+            FROM THE FEED.<br>
+            <span class="text-stroke">@IO.TANMAY</span>
+          </h2>
+          <p class="follow-strip-desc">
+            Daily visual experiments, behind-the-scenes moments, reels, and camera tests direct from Pune.
+          </p>
+        </div>
+        <div class="follow-strip-actions">
+          <a href="https://instagram.com/io.tanmay" target="_blank" rel="noopener noreferrer" class="btn-primary follow-strip-btn">
+            <span>FOLLOW @IO.TANMAY</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT & BOOKING SECTION -->
     <section class="contact section-pad" id="contact" aria-labelledby="contact-heading">
       <div class="contact-header">
-        <p class="eyebrow">CONTACT // 09</p>
+        <p class="eyebrow">CONTACT</p>
         <h2 id="contact-heading">LET'S TALK<br><span class="highlight-underline">ABOUT A FRAME.</span></h2>
         <p class="contact-subhead">
           Have an idea, a place worth exploring, or just want to connect? Send me a message. I’m building, learning, and
@@ -1946,14 +1808,13 @@
       </div>
 
       <div class="footer-nav mono">
-        <a href="#about">ABOUT ME</a>
-        <a href="#showreel">SHOWREEL</a>
-        <a href="#disciplines">WHAT I DO</a>
-        <a href="#work">SELECTED WORK</a>
+        <a href="#work">PHOTOGRAPHY</a>
         <a href="#reels">REELS &amp; AFTERMOVIES</a>
-        <a href="#instagram">LIVE INSTAGRAM (@IO.TANMAY)</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="#disciplines">WHAT I DO</a>
         <a href="#experience">CAMPUS EXPERIENCE</a>
         <a href="#skills">HOW I CREATE</a>
+        <a href="#instagram">INSTAGRAM</a>
         <a href="#contact">CONTACT</a>
       </div>
     </div>
