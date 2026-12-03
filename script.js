@@ -138,24 +138,8 @@
   }
 
   /* ==========================================================================
-     3. LIVE 24 FPS SMPTE TIMECODE
+     3. INDIA STANDARD TIME CLOCK
      ========================================================================== */
-  const timecodeDisplay = document.getElementById('timecodeDisplay');
-  let frameCount = 0;
-  function updateTimecode() {
-    frameCount = (frameCount + 1) % 24;
-    const now = new Date();
-    const h = String(now.getHours()).padStart(2, '0');
-    const m = String(now.getMinutes()).padStart(2, '0');
-    const s = String(now.getSeconds()).padStart(2, '0');
-    const f = String(frameCount).padStart(2, '0');
-    if (timecodeDisplay) {
-      timecodeDisplay.textContent = `${h}:${m}:${s}:${f}`;
-    }
-  }
-  setInterval(updateTimecode, 1000 / 24);
-
-  // India Standard Time clock
   const studioClock = document.getElementById('studioClock');
   function updateStudioClock() {
     if (!studioClock) return;
@@ -233,7 +217,7 @@
 
     // Defer focus and sound off the critical input frame to ensure instant Next Paint (<16ms INP)
     requestAnimationFrame(() => {
-      closeButton?.focus({ preventScroll: true });
+      if (menu.classList.contains('is-open')) closeButton.focus({ preventScroll: true });
     });
 
     if (soundEnabled) {
@@ -244,25 +228,17 @@
   function closeMenu(targetSelector) {
     menu.classList.remove('is-open');
     menuButton.setAttribute('aria-expanded', 'false');
-    if (targetSelector) {
-      const target = document.querySelector(targetSelector);
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth' });
-        try {
-          history.pushState(null, '', targetSelector);
-        } catch (_) {
-          window.location.hash = targetSelector;
-        }
-      }
+    const target = targetSelector ? document.querySelector(targetSelector) : null;
+    if (target) {
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: prefersReduced.matches ? 'instant' : 'smooth' });
+      history.pushState(null, '', targetSelector);
+    } else {
+      lastMenuFocusedElement?.focus({ preventScroll: true });
     }
-    const delay = prefersReduced.matches ? 0 : 400;
-    setTimeout(() => {
-      menu.inert = true;
-      menu.setAttribute('aria-hidden', 'true');
-      if (!targetSelector) {
-        lastMenuFocusedElement?.focus({ preventScroll: true });
-      }
-    }, delay);
+    menu.inert = true;
+    menu.setAttribute('aria-hidden', 'true');
   }
 
   function toggleMenu() {
@@ -274,6 +250,7 @@
   }
 
   if (menuButton && closeButton && menu) {
+    const lastMenuLink = [...menu.querySelectorAll('a[href]')].at(-1);
     menuButton.addEventListener('click', toggleMenu);
     closeButton.addEventListener('click', () => closeMenu());
     
@@ -299,6 +276,12 @@
       if (!menu.classList.contains('is-open')) return;
       if (e.key === 'Escape') {
         closeMenu();
+      }
+      if (e.key !== 'Tab' || !lastMenuLink) return;
+      const from = e.shiftKey ? closeButton : lastMenuLink;
+      if (document.activeElement === from) {
+        e.preventDefault();
+        (e.shiftKey ? lastMenuLink : closeButton).focus();
       }
     });
   }
